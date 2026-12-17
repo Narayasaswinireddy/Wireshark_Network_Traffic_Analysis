@@ -1,6 +1,6 @@
 # Wireshark_Network_Traffic_Analysis
 Network Traffic Capture and Analysis using Wireshark
-# Task 5: Capture and Analyze Network Traffic Using Wireshark
+#Capture and Analyze Network Traffic Using Wireshark
 
 ## Objective
 To capture live network packets and identify basic network protocols using Wireshark.
